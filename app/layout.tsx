@@ -30,7 +30,7 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         {/* Ο φύλακας τρέχει globally σε όλο το site */}
-        <SecurityShield />
+        {/*<SecurityShield />*/}
         {children}
       </body>
     </html>
